@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ═══════════════════════════════════════ -->
+        <!--         HERO BANNER (elevated)          -->
+        <!-- ═══════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="260dp"
+                android:background="@drawable/bg_hero_gradient"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingTop="40dp"
+                android:paddingBottom="40dp">
+
+                <!-- Glowing ring behind logo -->
+                <FrameLayout
+                    android:layout_width="108dp"
+                    android:layout_height="108dp">
+
+                    <!-- Outer glow ring -->
+                    <View
+                        android:layout_width="108dp"
+                        android:layout_height="108dp"
+                        android:background="@drawable/bg_logo_ring_outer" />
+
+                    <!-- White circle background for logo -->
+                    <View
+                        android:layout_width="88dp"
+                        android:layout_height="88dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_logo_circle" />
+
+                    <!-- Logo -->
+                    <ImageView
+                        android:id="@+id/ivLogo"
+                        android:layout_width="68dp"
+                        android:layout_height="68dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="STI Logo"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/sti_logo" />
+
+                </FrameLayout>
+
+                <!-- Title block -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.18"
+                    android:text="LOST &amp; FOUND"
+                    android:textColor="@color/white"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <!-- Thin accent line under title -->
+                <View
+                    android:layout_width="40dp"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="6dp"
+                    android:alpha="0.85"
+                    android:background="#FFD600" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.06"
+                    android:text="STI Global City Campus"
+                    android:textColor="#BBDEFB"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!--              FORM CARD                  -->
+        <!-- ═══════════════════════════════════════ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="-24dp"
+            android:layout_marginBottom="8dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="28dp"
+                android:paddingBottom="28dp">
+
+                <!-- Welcome heading -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-black"
+                    android:text="Create Account"
+                    android:textColor="@color/sti_blue"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif"
+                    android:text="Fill in your details to register as a student."
+                    android:textColor="#9E9E9E"
+                    android:textSize="13sp" />
+
+                <!-- ─── Divider ─── -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="4dp"
+                    android:background="@color/background"  />
+
+                <!-- ─── Full Name label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Full Name"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Full Name field with leading icon -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etFullName"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. Juan Dela Cruz"
+                        android:inputType="textPersonName|textCapWords"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Name icon"
+                        android:src="@drawable/ic_person_outline" />
+
+                </RelativeLayout>
+
+                <!-- ─── Student ID label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Student ID"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Student ID field with leading icon -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etStudentId"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. 04-2425-01234"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Student ID icon"
+                        android:src="@drawable/ic_badge_outline" />
+
+                </RelativeLayout>
+                <!-- ─── Course label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Course"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Course field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etCourse"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. BSIT"
+                        android:inputType="textCapCharacters"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Course icon"
+                        android:src="@drawable/ic_badge_outline" />
+
+                </RelativeLayout>
+
+                <!-- ─── Section label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Section"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Section field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etSection"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. BSIT - 2A"
+                        android:inputType="textCapCharacters"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Section icon"
+                        android:src="@drawable/ic_badge_outline" />
+
+                </RelativeLayout>
+
+                <!-- ─── Contact Number label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Contact Number"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Contact Number field -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etContact"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. 0917 123 4567"
+                        android:inputType="phone"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Contact icon"
+                        android:src="@drawable/ic_person_outline" />
+
+                </RelativeLayout>
+
+                <!-- ─── Email label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Email Address"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Email field with leading icon -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="e.g. juandelacruz@gmail.com"
+                        android:inputType="textEmailAddress"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="14dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Email icon"
+                        android:src="@drawable/ic_email_outline" />
+
+                </RelativeLayout>
+
+                <!-- ─── Password label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Password"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Password field with icons -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="At least 6 characters"
+                        android:inputType="textPassword"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="52dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Password icon"
+                        android:src="@drawable/ic_lock_outline" />
+
+                    <ImageButton
+                        android:id="@+id/ibTogglePassword"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:alpha="0.55"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Toggle password visibility"
+                        android:padding="12dp"
+                        android:src="@drawable/ic_baseline_visibility_off_24" />
+
+                </RelativeLayout>
+
+                <!-- ─── Confirm Password label ─── -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.04"
+                    android:text="Confirm Password"
+                    android:textColor="#424242"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <!-- Confirm Password field with icons -->
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="8dp">
+
+                    <EditText
+                        android:id="@+id/etConfirmPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_input_elevated"
+                        android:fontFamily="sans-serif"
+                        android:hint="Re-enter your password"
+                        android:inputType="textPassword"
+                        android:maxLines="1"
+                        android:paddingStart="48dp"
+                        android:paddingEnd="52dp"
+                        android:textColor="#212121"
+                        android:textColorHint="#BDBDBD"
+                        android:textSize="14sp" />
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_alignParentStart="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="14dp"
+                        android:alpha="0.45"
+                        android:contentDescription="Confirm password icon"
+                        android:src="@drawable/ic_lock_outline" />
+
+                    <ImageButton
+                        android:id="@+id/ibToggleConfirmPassword"
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:alpha="0.55"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:contentDescription="Toggle confirm password visibility"
+                        android:padding="12dp"
+                        android:src="@drawable/ic_baseline_visibility_off_24" />
+
+                </RelativeLayout>
+
+                <!-- ─── Error Message ─── -->
+                <TextView
+                    android:id="@+id/tvErrorMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_error_elevated"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center_vertical"
+                    android:padding="12dp"
+                    android:text="Please check your details and try again."
+                    android:textColor="#C62828"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+
+                <!-- ─── Verification Info Banner ─── -->
+                <TextView
+                    android:id="@+id/tvVerificationInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="#E8F5E9"
+                    android:drawableStart="@drawable/ic_email_outline"
+                    android:drawablePadding="8dp"
+                    android:fontFamily="sans-serif"
+                    android:gravity="center_vertical"
+                    android:padding="12dp"
+                    android:text="A verification email will be sent to your email address after registration."
+                    android:textColor="#2E7D32"
+                    android:textSize="12sp"
+                    android:visibility="visible" />
+
+                <!-- ─── Register Button ─── -->
+                <Button
+                    android:id="@+id/btnRegister"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/bg_button_primary_elevated"
+                    android:elevation="4dp"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.1"
+                    android:stateListAnimator="@null"
+                    android:text="REGISTER"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!--           LOGIN REDIRECT FOOTER         -->
+        <!-- ═══════════════════════════════════════ -->
+        <TextView
+            android:id="@+id/tvLoginRedirect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:text="Already have an account? Log In"
+            android:textColor="@color/sti_blue"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+</ScrollView>
